@@ -17,7 +17,7 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            cd /home/apps/deployement-practice-monolythic
+            cd /home/apps/deployment-practice-monolythic
             git fetch origin
             git reset --hard origin/main
             docker-compose build --no-cache frontend
