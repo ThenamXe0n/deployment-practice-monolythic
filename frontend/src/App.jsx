@@ -9,6 +9,7 @@ function App() {
   return (
     <>
     <h1>Working project changes auto deployed </h1>
+    <p>this is second part</p>
     </>
   )
 }
