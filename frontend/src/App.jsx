@@ -8,12 +8,7 @@ function App() {
 
   return (
     <>
-      <h1> 
-        Congratulations !! we have finally unlocked the manual deployment using
-        docker and nginx
-        {/* <span> *** this is final </span> */}
-      </h1>
-      <div>i am fed up of this version errors </div>
+       <h1>finallllyyyyyyyyyy!!!!!!!!!!!!!</h1>
     </>
   );
 }
