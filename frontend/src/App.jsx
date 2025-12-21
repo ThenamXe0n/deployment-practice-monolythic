@@ -11,6 +11,7 @@ function App() {
     <h1>Working project changes auto deployed </h1>
     <p>this is second part</p>
     <button>add me</button>
+    <button>my button</button>
     </>
   )
 }
